@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/BL/">
+    <Project Path="TheProduct.business/TheProduct.business.csproj" Id="ecd9f5c2-ee6c-4207-a890-d5bb7b5350bb" />
+  </Folder>
+  <Folder Name="/DAL/">
+    <Project Path="TheProduct.Data/TheProduct.Data.csproj" Id="98d5e8f1-f20b-4034-b5fb-6c2ab87c5c43" />
+  </Folder>
+  <Folder Name="/PL/">
+    <Project Path="GestorProductosApi/TheProduct.presentation.csproj" />
+  </Folder>
+  <Project Path="TheProduct.Tests/TheProduct.Tests.csproj" Id="c9cff7d4-ffe7-4a62-a055-be17a010ed00" />
+</Solution>
