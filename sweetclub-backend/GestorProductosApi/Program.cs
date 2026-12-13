@@ -24,8 +24,6 @@ builder.Services.AddCors(options =>
             .WithOrigins(
                 "http://localhost:3000",
                 "https://sweet-club-rmzn.vercel.app"
-                "https://sweet-club-rmzn-git-main-santiagorojass018-2635s-projects.vercel.app/"
-                "https://sweet-club-rmzn-jhzypg79f-santiagorojass018-2635s-projects.vercel.app/"
             )
             .AllowAnyHeader()
             .AllowAnyMethod();
