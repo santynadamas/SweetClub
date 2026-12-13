@@ -16,7 +16,6 @@ using TheProduct.Data.Repositories;
 var builder = WebApplication.CreateBuilder(args);
 
 // Configuración de CORS
-
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("NextJs", policy =>
@@ -146,12 +145,10 @@ using (var scope = app.Services.CreateScope())
 }
 
 // Configuración de Swagger
-if (app.Environment.IsDevelopment())
-{
-    app.UseSwagger();
-    app.UseSwaggerUI();
-}
+app.UseSwagger();
+app.UseSwaggerUI();
 
+// Configuración HTTPS
 if (!app.Environment.IsDevelopment())
 {
     app.UseHttpsRedirection();
