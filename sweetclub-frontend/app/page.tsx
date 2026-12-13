@@ -358,12 +358,12 @@ async function ContenidoHome() {
             </div>
 
             <Link
-              href="/acerca-de
+              href="/acerca-de"
               className="inline-flex shrink-0 items-center gap-2 self-start rounded-full border border-primary-foreground/50 px-6 py-3 text-sm text-primary-foreground transition-colors hover:bg-primary-foreground hover:text-primary md:self-center"
             >
               Conocé más
               <ArrowRight size={16} />
-            </Link>
+            </Link>no
           </div>
         </div>
       </section>
