@@ -363,7 +363,7 @@ async function ContenidoHome() {
             >
               Conocé más
               <ArrowRight size={16} />
-            </Link>no
+            </Link>
           </div>
         </div>
       </section>
