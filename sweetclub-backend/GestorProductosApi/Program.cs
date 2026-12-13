@@ -21,7 +21,12 @@ builder.Services.AddCors(options =>
     options.AddPolicy("NextJs", policy =>
     {
         policy
-            .WithOrigins("http://localhost:3000")
+            .WithOrigins(
+                "http://localhost:3000",
+                "https://sweet-club-rmzn.vercel.app"
+                "https://sweet-club-rmzn-git-main-santiagorojass018-2635s-projects.vercel.app/"
+                "https://sweet-club-rmzn-jhzypg79f-santiagorojass018-2635s-projects.vercel.app/"
+            )
             .AllowAnyHeader()
             .AllowAnyMethod();
     });
