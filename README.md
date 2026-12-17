@@ -391,8 +391,7 @@ frontend, el backend y la base de datos:
 
 ### Direcciones de producción
 
--   **Aplicación web:** https://sweet-club-rmzn.vercel.app/
--   **API:** https://sweetclub.onrender.com
+-   **Aplicación web:** https://sweet-club-one.vercel.app/
 -   **Documentación de la API:**
     https://sweetclub.onrender.com/swagger/index.html
 
